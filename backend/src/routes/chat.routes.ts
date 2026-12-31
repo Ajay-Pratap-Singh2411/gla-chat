@@ -99,8 +99,8 @@ router.post("/", async (req: Request, res: Response) => {
 
     if (apiKey) {
       const genAI = new GoogleGenerativeAI(apiKey);
-      // Support gemini-1.5-flash or model specified in env
-      const modelName = process.env.GEMINI_MODEL || "gemini-1.5-flash";
+      // Support gemini-3.5-flash-lite or model specified in env
+      const modelName = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
       const model = genAI.getGenerativeModel({
         model: modelName,
         systemInstruction: GLA_SYSTEM_PROMPT,
